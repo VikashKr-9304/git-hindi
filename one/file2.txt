@@ -1,1 +1,2 @@
-this is my fole one for git folder
+this is my file two for git folder
+adding more content to file two.
